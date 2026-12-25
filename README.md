@@ -89,3 +89,24 @@ Five H₂ regtests with the old and the new charge correction; the folder name i
 | 23_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_0 | ri20_rs60 | 23.589 | 23.588 |
 | 23_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_0 | ri20_rs120 | 23.577 | 23.577 |
 | 23_RIRS_G0W0_PBE_2D_AUTO_RI_H2_pool_lmax_0 | ri20_rs200 | 23.706 | 23.749 |
+
+## G₀W₀ gaps (`gw_gaps/`)
+
+The same correction is used in G₀W₀. Direct G₀W₀<span>@</span>PBE gaps (eV) with the old and the new correction of the charge. LiF and MgO: aug-TZVP-MOLOPT-GTH basis sets; MoS₂: aug-SZV-MOLOPT-GTH; hBN: aug-DZVP-MOLOPT-GTH. The monolayers are periodic in x and y and were computed with a CP2K version that also contains other open pull requests.
+
+| system | k mesh | RI functions | old correction | new correction |
+|---|---|---|---|---|
+| LiF | 10×10×10 | 255 | 13.731 | 13.732 |
+| MgO | 10×10×10 | 265 | 7.404 | 7.404 |
+| MoS₂ monolayer | 6×6 | 157 | 2.440 | 2.439 |
+| MoS₂ monolayer | 9×9 | 157 | 2.438 | 2.437 |
+| MoS₂ monolayer | 12×12 | 157 | 2.439 | 2.438 |
+| MoS₂ monolayer | 18×18 | 157 | 2.440 | 2.438 |
+| MoS₂ monolayer | 6×6 | 208 | 2.437 | 2.438 |
+| MoS₂ monolayer | 12×12 | 208 | 2.436 | 2.437 |
+| hBN monolayer | 6×6 | 132 | 7.438 | 7.434 |
+| hBN monolayer | 9×9 | 132 | 7.452 | 7.448 |
+| hBN monolayer | 12×12 | 132 | 7.457 | 7.453 |
+| hBN monolayer | 18×18 | 132 | 7.460 | 7.456 |
+| hBN monolayer | 6×6 | 178 | 7.430 | 7.437 |
+| hBN monolayer | 12×12 | 178 | 7.447 | 7.455 |
